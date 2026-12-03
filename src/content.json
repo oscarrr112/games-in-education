@@ -2,7 +2,7 @@
   "conference": {
     "name": "Games in Education",
     "date": "12 月 11 日 · 瑞典 09:00–12:00 / 北京 16:00–19:00",
-    "location": "哔哩哔哩和 Zoom 线上直播 · 中文 / English",
+    "location": "哔哩哔哩和 Zoom 线上直播 · 英文演讲，中文字幕",
     "heroTitle": "Games in<br><em>Education</em>",
     "heroText": "游戏能不能真正帮助学习？又该怎样帮助学习？",
     "classroomImage": "",
@@ -234,7 +234,7 @@
     },
     {
       "title": "活动语言 / Language",
-      "text": "中文和英文，部分报告为英文。\nChinese and English. Some talks are in English."
+      "text": "所有演讲均为英文，并配有中文字幕。\nAll talks are in English, with Chinese subtitles."
     }
   ]
 }
