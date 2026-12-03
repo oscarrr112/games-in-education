@@ -53,6 +53,8 @@ const copy = {
     "哔哩哔哩 / Zoom 线上直播": "Online via Zoom",
     "Daniel 报告 / Daniel’s Talk": "Daniel’s Talk",
     "Educational gamification and challenges connected to it。报告后预留 5 分钟机动时间。": "Educational gamification and challenges connected to it. A five-minute buffer follows the talk.",
+    "开场与介绍 / Opening & Introduction": "Opening & Introduction",
+    "开场 / Opening": "Opening",
     "圆桌讨论 / Panel": "Panel",
     "讨论 / Panel": "Panel",
     "休息 / Break": "Break",
@@ -177,6 +179,8 @@ const copy = {
     "哔哩哔哩 / Zoom 线上直播": "哔哩哔哩 / Zoom 线上直播",
     "Daniel 报告 / Daniel’s Talk": "Daniel 报告",
     "Educational gamification and challenges connected to it。报告后预留 5 分钟机动时间。": "教育游戏化及其挑战。报告后预留 5 分钟机动时间。",
+    "开场与介绍 / Opening & Introduction": "开场与介绍",
+    "开场 / Opening": "开场",
     "圆桌讨论 / Panel": "圆桌讨论",
     "讨论 / Panel": "讨论",
     "休息 / Break": "休息",
@@ -258,7 +262,7 @@ const copy = {
 let theme = 0;
 let speaker = 0;
 let day = 1;
-let sessionId = 'liu';
+let sessionId = data.sessions[0].id;
 let zone = 'Europe/Stockholm';
 let mapList = true;
 
@@ -312,6 +316,7 @@ function propArt(item) {
 }
 function agendaIcon(id) {
   const icons = {
+    opening:'<path d="M5 21V4h12l-2.5 4L17 12H5"/>',
     liu:'<rect x="8" y="6" width="8" height="12" rx="4"/><path d="M5 13a7 7 0 0 0 14 0m-7 7v3"/>',
     daniel:'<path d="m12 3 9 5v9l-9 5-9-5V8Zm0 10 9-5m-9 5L3 8m9 5v9"/>',
     panel:'<path d="M3 5h14v9h-7l-4 4v-4H3Zm14 4h4v10h-4l-3 3v-4h-3"/>',

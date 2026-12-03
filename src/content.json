@@ -92,7 +92,10 @@
       "affiliation": "Tampere University（芬兰坦佩雷大学）",
       "photo": "",
       "bio": "研究游戏式学习（game-based learning）的设计，用实验检验具体的游戏设计怎样影响学生的学习和动机，涉及情感化设计、难度自适应以及用游戏帮助中学生理解 AI 伦理等课题。\n\nResearches the design of game-based learning, using experiments to test how specific game design choices affect students' learning and motivation. Topics include emotional design, difficulty adaptation, and a game that helps secondary-school students understand AI ethics.",
-      "title": "报告题目待定 / To be announced",
+      "title": {
+        "en": "How learning games and their design can shape learners’ motivation, emotional experiences, and individual learning processes",
+        "zh": "学习游戏及其设计如何塑造学习者的动机、情感体验和个体学习过程"
+      },
       "abstract": "",
       "language": "",
       "tech": "",
@@ -157,6 +160,17 @@
   ],
   "sessions": [
     {
+      "id": "opening",
+      "day": 1,
+      "start": "2026-12-11T09:00:00+01:00",
+      "end": "2026-12-11T09:05:00+01:00",
+      "title": "开场与介绍 / Opening & Introduction",
+      "speaker": "",
+      "format": "开场 / Opening",
+      "place": "哔哩哔哩 / Zoom 线上直播",
+      "abstract": ""
+    },
+    {
       "id": "liu",
       "day": 1,
       "start": "2026-12-11T09:05:00+01:00",
@@ -220,7 +234,10 @@
       "speaker": "Antti Koskinen",
       "format": "报告 / Talk",
       "place": "哔哩哔哩 / Zoom 线上直播",
-      "abstract": "报告题目待定。"
+      "abstract": {
+        "en": "How learning games and their design can shape learners’ motivation, emotional experiences, and individual learning processes.",
+        "zh": "学习游戏及其设计如何塑造学习者的动机、情感体验和个体学习过程。"
+      }
     }
   ],
   "practical": [

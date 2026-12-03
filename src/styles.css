@@ -160,7 +160,7 @@ h2 { font-size: 43px; line-height: 1.15; }
 .speaker-label h3, .speaker-label strong { display: block; font-size: 19px; line-height: 1.3; overflow-wrap: anywhere; }
 .speaker-label h3 span { font-size: 16px; }
 .speaker-label p, .speaker-label small { display: block; margin-top: 4px; color: var(--muted); font-size: 14px; overflow-wrap: anywhere; }
-.speaker-detail { display: grid; grid-template-columns: 1.45fr .62fr auto; align-items: center; gap: 20px; max-width: 1040px; margin: 24px auto 0; padding: 17px 20px; border: 1px solid var(--line); background: #f6f7f4; }
+.speaker-detail { display: grid; grid-template-columns: 1fr 1.35fr auto; align-items: center; gap: 20px; max-width: 1040px; margin: 24px auto 0; padding: 17px 20px; border: 1px solid var(--line); background: #f6f7f4; }
 .speaker-panels .speaker-detail { display: none; }
 #speaker-choice-liu:checked ~ .speaker-panels #speaker-liu,
 #speaker-choice-daniel:checked ~ .speaker-panels #speaker-daniel,
