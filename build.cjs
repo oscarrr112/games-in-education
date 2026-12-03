@@ -3,9 +3,14 @@ const path = require('node:path');
 const eventSite = require('./src/app.js');
 
 const read = file => fs.readFileSync(path.join(__dirname, 'src', file), 'utf8');
-const image = (file, type) => {
-  const bytes = fs.readFileSync(path.join(__dirname, 'src', 'assets', file));
-  return 'data:image/' + type + ';base64,' + bytes.toString('base64');
+// Images are copied next to the pages (assets/) and loaded as separate files,
+// so the browser can cache them and both language pages share them.
+const outputAssets = path.join(__dirname, 'assets');
+fs.rmSync(outputAssets, {recursive: true, force: true});
+fs.mkdirSync(outputAssets);
+const image = file => {
+  fs.copyFileSync(path.join(__dirname, 'src', 'assets', file), path.join(outputAssets, file));
+  return 'assets/' + file;
 };
 const inlineJSON = value => JSON.stringify(value).replaceAll('<', '\\u003c');
 const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({
