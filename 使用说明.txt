@@ -1,0 +1,19 @@
+Games in Education · 游戏与教育
+
+使用
+将压缩包完整解压后，用 Edge、Chrome 或其他浏览器打开 index.html。首页默认显示英文，也可以直接打开 index-zh.html 查看中文版。
+学生演讲者（Mette Christiansen、Polina Smirnova）已并入“演讲者”部分，作为第四张演讲者卡片展示研究摘要和两位学生的简介。student-research.html 和 student-research-zh.html 只保留为跳转页，打开后会转到对应语言首页的学生演讲者卡片，旧链接仍然可用。
+卡带拖放、日程视图和动态时区切换需要浏览器运行 JavaScript。演讲者简介、活动详情，以及可展开的研究主题和各时区日程可以直接浏览。
+部署时请将四个 HTML（两个首页和两个跳转页）放到同一目录。页面已内嵌图片、样式和脚本。
+
+更新活动信息
+在 src/content.json 中填写 conference.bilibiliUrl 的 B 站直播间网址。conference.registrationUrl 用于 Eventbrite 报名。
+活动文案有变动时，同时更新 src/content.json 和 src/app.js 对应的中英翻译。
+学生演讲者的信息写在 src/content.json 的 speakers 最后一项（含 members 成员列表），中英文以 {en, zh} 形式直接写在该项里。
+在本目录运行 node build.cjs 重新生成四个 HTML，无需安装第三方依赖。
+
+嘉宾照片来源
+刘梦霏：https://baike.sogou.com/v184236384.htm
+Daniel Cermak-Sassenrath：根据提供的参考图重绘的黑白线稿。
+Antti Koskinen：https://researchportal.tuni.fi/en/persons/antti-koskinen/
+Mette Christiansen、Polina Smirnova：活动资料中提供的照片。
