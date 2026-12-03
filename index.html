@@ -3,6 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>// Runs at the top of the English page (index.html) only.
+// A language the visitor picked with EN / 中文 wins; otherwise the browser's
+// first preferred language decides. index-zh.html is never redirected, so a
+// shared Chinese link always opens in Chinese.
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem('gie-language'); } catch (error) {}
+  var preferred = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+  var chinese = saved ? saved === 'zh' : /^zh\b/i.test(preferred);
+  if (chinese) location.replace('index-zh.html' + location.search + location.hash);
+})();
+</script>
 <meta name="theme-color" content="#ffffff">
 <meta name="description" content="Games in Education, an online event about game-based learning, in English with Chinese subtitles.">
 <title>Games in Education</title>
@@ -531,7 +543,7 @@ html:not([data-app-ready]) [data-interactive] { display: none; }
         <p>Talk title to be announced. A five-minute buffer follows the talk.</p>
         <ul class="quick-times"><li>Sweden · CET (UTC+1) · 09:05–09:35</li><li>Beijing · CST (UTC+8) · 16:05–16:35</li><li>UTC · 08:05–08:35</li></ul>
         <a href="#speaker-liu">About the speaker →</a>
-        <a class="calendar" download="games-in-education-liu.ics" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FGames%20in%20Education%2F%2FProgramme%2F%2FEN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Aliu-20261211T080500Z%40playlearn.local%0D%0ADTSTAMP%3A20261203T153726Z%0D%0ADTSTART%3A20261211T080500Z%0D%0ADTEND%3A20261211T083500Z%0D%0ASUMMARY%3ALiu%20Mengfei%20Talk%0D%0ADESCRIPTION%3ATalk%20title%20to%20be%20announced.%20A%20five-minute%20buffer%20follows%20the%20talk.%5CnLiu%20Mengfei%0D%0ALOCATION%3AOnline%20via%20Zoom%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A">Add to calendar (.ics)</a>
+        <a class="calendar" download="games-in-education-liu.ics" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FGames%20in%20Education%2F%2FProgramme%2F%2FEN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Aliu-20261211T080500Z%40playlearn.local%0D%0ADTSTAMP%3A20261203T153939Z%0D%0ADTSTART%3A20261211T080500Z%0D%0ADTEND%3A20261211T083500Z%0D%0ASUMMARY%3ALiu%20Mengfei%20Talk%0D%0ADESCRIPTION%3ATalk%20title%20to%20be%20announced.%20A%20five-minute%20buffer%20follows%20the%20talk.%5CnLiu%20Mengfei%0D%0ALOCATION%3AOnline%20via%20Zoom%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A">Add to calendar (.ics)</a>
       </div>
     </details><details class="quick-item">
       <summary>Daniel’s Talk</summary>
@@ -540,7 +552,7 @@ html:not([data-app-ready]) [data-interactive] { display: none; }
         <p>Educational gamification and challenges connected to it. A five-minute buffer follows the talk.</p>
         <ul class="quick-times"><li>Sweden · CET (UTC+1) · 09:40–10:10</li><li>Beijing · CST (UTC+8) · 16:40–17:10</li><li>UTC · 08:40–09:10</li></ul>
         <a href="#speaker-daniel">About the speaker →</a>
-        <a class="calendar" download="games-in-education-daniel.ics" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FGames%20in%20Education%2F%2FProgramme%2F%2FEN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Adaniel-20261211T084000Z%40playlearn.local%0D%0ADTSTAMP%3A20261203T153726Z%0D%0ADTSTART%3A20261211T084000Z%0D%0ADTEND%3A20261211T091000Z%0D%0ASUMMARY%3ADaniel%E2%80%99s%20Talk%0D%0ADESCRIPTION%3AEducational%20gamification%20and%20challenges%20connected%20to%20it.%20A%20five-minute%20buffer%20follows%20the%20talk.%5CnDaniel%20Cermak-Sassenrath%0D%0ALOCATION%3AOnline%20via%20Zoom%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A">Add to calendar (.ics)</a>
+        <a class="calendar" download="games-in-education-daniel.ics" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FGames%20in%20Education%2F%2FProgramme%2F%2FEN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Adaniel-20261211T084000Z%40playlearn.local%0D%0ADTSTAMP%3A20261203T153939Z%0D%0ADTSTART%3A20261211T084000Z%0D%0ADTEND%3A20261211T091000Z%0D%0ASUMMARY%3ADaniel%E2%80%99s%20Talk%0D%0ADESCRIPTION%3AEducational%20gamification%20and%20challenges%20connected%20to%20it.%20A%20five-minute%20buffer%20follows%20the%20talk.%5CnDaniel%20Cermak-Sassenrath%0D%0ALOCATION%3AOnline%20via%20Zoom%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A">Add to calendar (.ics)</a>
       </div>
     </details><details class="quick-item">
       <summary>Panel</summary>
@@ -549,7 +561,7 @@ html:not([data-app-ready]) [data-interactive] { display: none; }
         
         <ul class="quick-times"><li>Sweden · CET (UTC+1) · 10:15–10:45</li><li>Beijing · CST (UTC+8) · 17:15–17:45</li><li>UTC · 09:15–09:45</li></ul>
         
-        <a class="calendar" download="games-in-education-panel.ics" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FGames%20in%20Education%2F%2FProgramme%2F%2FEN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Apanel-20261211T091500Z%40playlearn.local%0D%0ADTSTAMP%3A20261203T153726Z%0D%0ADTSTART%3A20261211T091500Z%0D%0ADTEND%3A20261211T094500Z%0D%0ASUMMARY%3APanel%0D%0ADESCRIPTION%3A%5Cn%0D%0ALOCATION%3AOnline%20via%20Zoom%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A">Add to calendar (.ics)</a>
+        <a class="calendar" download="games-in-education-panel.ics" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FGames%20in%20Education%2F%2FProgramme%2F%2FEN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Apanel-20261211T091500Z%40playlearn.local%0D%0ADTSTAMP%3A20261203T153939Z%0D%0ADTSTART%3A20261211T091500Z%0D%0ADTEND%3A20261211T094500Z%0D%0ASUMMARY%3APanel%0D%0ADESCRIPTION%3A%5Cn%0D%0ALOCATION%3AOnline%20via%20Zoom%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A">Add to calendar (.ics)</a>
       </div>
     </details><details class="quick-item">
       <summary>Break</summary>
@@ -558,7 +570,7 @@ html:not([data-app-ready]) [data-interactive] { display: none; }
         
         <ul class="quick-times"><li>Sweden · CET (UTC+1) · 10:45–11:00</li><li>Beijing · CST (UTC+8) · 17:45–18:00</li><li>UTC · 09:45–10:00</li></ul>
         
-        <a class="calendar" download="games-in-education-break.ics" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FGames%20in%20Education%2F%2FProgramme%2F%2FEN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Abreak-20261211T094500Z%40playlearn.local%0D%0ADTSTAMP%3A20261203T153726Z%0D%0ADTSTART%3A20261211T094500Z%0D%0ADTEND%3A20261211T100000Z%0D%0ASUMMARY%3ABreak%0D%0ADESCRIPTION%3A%5Cn%0D%0ALOCATION%3AOnline%20via%20Zoom%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A">Add to calendar (.ics)</a>
+        <a class="calendar" download="games-in-education-break.ics" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FGames%20in%20Education%2F%2FProgramme%2F%2FEN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Abreak-20261211T094500Z%40playlearn.local%0D%0ADTSTAMP%3A20261203T153939Z%0D%0ADTSTART%3A20261211T094500Z%0D%0ADTEND%3A20261211T100000Z%0D%0ASUMMARY%3ABreak%0D%0ADESCRIPTION%3A%5Cn%0D%0ALOCATION%3AOnline%20via%20Zoom%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A">Add to calendar (.ics)</a>
       </div>
     </details><details class="quick-item">
       <summary>Student Talk</summary>
@@ -567,7 +579,7 @@ html:not([data-app-ready]) [data-interactive] { display: none; }
         <p>Children’s Sharing in Games and Everyday Life. A five-minute buffer follows the talk.</p>
         <ul class="quick-times"><li>Sweden · CET (UTC+1) · 11:00–11:25</li><li>Beijing · CST (UTC+8) · 18:00–18:25</li><li>UTC · 10:00–10:25</li></ul>
         <a href="#speaker-student">About the speaker →</a>
-        <a class="calendar" download="games-in-education-student.ics" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FGames%20in%20Education%2F%2FProgramme%2F%2FEN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Astudent-20261211T100000Z%40playlearn.local%0D%0ADTSTAMP%3A20261203T153726Z%0D%0ADTSTART%3A20261211T100000Z%0D%0ADTEND%3A20261211T102500Z%0D%0ASUMMARY%3AStudent%20Talk%0D%0ADESCRIPTION%3AChildren%E2%80%99s%20Sharing%20in%20Games%20and%20Everyday%20Life.%20A%20five-minute%20buffer%20follows%20the%20talk.%5CnMette%20Christiansen%20%C2%B7%20Polina%20Smirnova%0D%0ALOCATION%3AOnline%20via%20Zoom%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A">Add to calendar (.ics)</a>
+        <a class="calendar" download="games-in-education-student.ics" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FGames%20in%20Education%2F%2FProgramme%2F%2FEN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Astudent-20261211T100000Z%40playlearn.local%0D%0ADTSTAMP%3A20261203T153939Z%0D%0ADTSTART%3A20261211T100000Z%0D%0ADTEND%3A20261211T102500Z%0D%0ASUMMARY%3AStudent%20Talk%0D%0ADESCRIPTION%3AChildren%E2%80%99s%20Sharing%20in%20Games%20and%20Everyday%20Life.%20A%20five-minute%20buffer%20follows%20the%20talk.%5CnMette%20Christiansen%20%C2%B7%20Polina%20Smirnova%0D%0ALOCATION%3AOnline%20via%20Zoom%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A">Add to calendar (.ics)</a>
       </div>
     </details><details class="quick-item">
       <summary>Antti’s Talk</summary>
@@ -576,7 +588,7 @@ html:not([data-app-ready]) [data-interactive] { display: none; }
         <p>Talk title to be announced.</p>
         <ul class="quick-times"><li>Sweden · CET (UTC+1) · 11:30–12:00</li><li>Beijing · CST (UTC+8) · 18:30–19:00</li><li>UTC · 10:30–11:00</li></ul>
         <a href="#speaker-antti">About the speaker →</a>
-        <a class="calendar" download="games-in-education-antti.ics" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FGames%20in%20Education%2F%2FProgramme%2F%2FEN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Aantti-20261211T103000Z%40playlearn.local%0D%0ADTSTAMP%3A20261203T153726Z%0D%0ADTSTART%3A20261211T103000Z%0D%0ADTEND%3A20261211T110000Z%0D%0ASUMMARY%3AAntti%E2%80%99s%20Talk%0D%0ADESCRIPTION%3ATalk%20title%20to%20be%20announced.%5CnAntti%20Koskinen%0D%0ALOCATION%3AOnline%20via%20Zoom%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A">Add to calendar (.ics)</a>
+        <a class="calendar" download="games-in-education-antti.ics" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FGames%20in%20Education%2F%2FProgramme%2F%2FEN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Aantti-20261211T103000Z%40playlearn.local%0D%0ADTSTAMP%3A20261203T153939Z%0D%0ADTSTART%3A20261211T103000Z%0D%0ADTEND%3A20261211T110000Z%0D%0ASUMMARY%3AAntti%E2%80%99s%20Talk%0D%0ADESCRIPTION%3ATalk%20title%20to%20be%20announced.%5CnAntti%20Koskinen%0D%0ALOCATION%3AOnline%20via%20Zoom%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A">Add to calendar (.ics)</a>
       </div>
     </details>
   </details>
@@ -625,6 +637,8 @@ html:not([data-app-ready]) [data-interactive] { display: none; }
       if (event.button > 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       const language = link.dataset.language;
       const chinese = language === 'zh';
+      // Remembered so index.html stops choosing a language from the browser setting.
+      try { localStorage.setItem('gie-language', language); } catch {}
       applyLanguage?.(language);
       for (const text of document.querySelectorAll('[data-text-en][data-text-zh]')) {
         text.textContent = chinese ? text.dataset.textZh : text.dataset.textEn;

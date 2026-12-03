@@ -1,7 +1,8 @@
 Games in Education · 游戏与教育
 
 使用
-将压缩包完整解压后，用 Edge、Chrome 或其他浏览器打开 index.html。首页默认显示英文，也可以直接打开 index-zh.html 查看中文版。
+将压缩包完整解压后，用 Edge、Chrome 或其他浏览器打开 index.html。也可以直接打开 index-zh.html 查看中文版。
+自动选择语言：打开 index.html 时，如果浏览器的首选语言是中文，页面会自动跳转到 index-zh.html；其他语言保持英文。访客点过 EN 或 中文 按钮后，浏览器会记住这个选择，之后不再自动跳转。直接打开 index-zh.html 始终显示中文。相关代码在 src/language-redirect.js。
 学生演讲者（Mette Christiansen、Polina Smirnova）已并入“演讲者”部分，作为第四张演讲者卡片展示研究摘要和两位学生的简介。student-research.html 和 student-research-zh.html 只保留为跳转页，打开后会转到对应语言首页的学生演讲者卡片，旧链接仍然可用。
 卡带拖放、日程视图和动态时区切换需要浏览器运行 JavaScript。演讲者简介、活动详情，以及可展开的研究主题和各时区日程可以直接浏览。
 部署时请将四个 HTML（两个首页和两个跳转页）和 assets 文件夹一起放到同一目录。样式和脚本已内嵌在页面里，图片放在 assets 文件夹中单独加载，这样页面更小，两个语言版本也能共用同一批图片。

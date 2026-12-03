@@ -95,6 +95,7 @@ for (const language of Object.keys(localeCodes)) {
   const event = eventSite(siteData, assets, language);
   const replacements = {
     __LANG__: localeCodes[language],
+    __LANGUAGE_REDIRECT__: language === 'en' ? `<script>${read('language-redirect.js')}</script>` : '',
     __STYLE__: style,
     __HEADER__: headerMarkup(language),
     __CONTENT__: inlineJSON(siteData),

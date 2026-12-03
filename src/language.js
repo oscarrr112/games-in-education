@@ -5,6 +5,8 @@ function bindLanguageLinks(applyLanguage) {
       if (event.button > 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       const language = link.dataset.language;
       const chinese = language === 'zh';
+      // Remembered so index.html stops choosing a language from the browser setting.
+      try { localStorage.setItem('gie-language', language); } catch {}
       applyLanguage?.(language);
       for (const text of document.querySelectorAll('[data-text-en][data-text-zh]')) {
         text.textContent = chinese ? text.dataset.textZh : text.dataset.textEn;
