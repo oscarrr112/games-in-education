@@ -2,13 +2,14 @@
   "conference": {
     "name": "Games in Education",
     "date": "12 月 11 日 · 瑞典 09:00–12:00 / 北京 16:00–19:00",
-    "location": "哔哩哔哩和 Zoom 线上直播 · 英文演讲，中文字幕",
+    "location": "腾讯会议和 Zoom 线上直播 · 英文演讲，中文字幕",
     "heroTitle": "Games in<br><em>Education</em>",
     "heroText": "游戏能不能真正帮助学习？又该怎样帮助学习？",
     "classroomImage": "",
     "finaleImage": "",
     "registrationUrl": "https://www.eventbrite.com/e/games-in-educationcan-games-really-help-us-learn-tickets-2005390252228",
-    "bilibiliUrl": "",
+    "tencentMeetingUrl": "https://meeting.tencent.com/dm/POcotF9Twg1H",
+    "tencentMeetingId": "835-761-847",
     "submissionUrl": "",
     "aboutZh": "在中国，游戏常常和“毁人”联系在一起，却很少被看作“育人”的工具。但游戏能不能真正帮助学习？又该怎样帮助学习？\n\n本次活动邀请三位任职于芬兰、瑞典和中国高校的研究者，从各自的研究出发分享三条不同的路径：游戏设计怎样影响学习和动机，游戏化教育的可能与挑战，以及怎样把优秀的商业游戏带进课堂、让教师和社会学会“用好游戏”。",
     "aboutEn": "Can games really help us learn, and if so, how?\n\nThis event brings together three researchers based at universities in Finland, Sweden and China, each sharing a different approach from their own work: how game design shapes learning and motivation, the promise and challenges of educational gamification, and how to bring high-quality commercial games into the classroom and help teachers and society make good use of games."
@@ -23,7 +24,7 @@
     "prepTitle": "观看须知<br><em>Event details</em>",
     "prepText": "了解本次直播的时间、语言和观看方式。",
     "finalTitle": "线上直播<br><em>Watch online</em>",
-    "finalText": "12 月 11 日可通过哔哩哔哩或 Zoom 观看。通过 Eventbrite 报名即可获取 Zoom 链接。"
+    "finalText": "12 月 11 日可通过腾讯会议或 Zoom 观看。腾讯会议号 835-761-847，点击下方按钮即可入会；通过 Eventbrite 报名可获取 Zoom 链接。"
   },
   "themes": [
     {
@@ -31,28 +32,28 @@
       "subtitle": "刘梦霏 · 课游（Class-i-Game）与游戏素养",
       "symbol": "♜",
       "color": "#ffda63",
-      "description": "一款商业游戏怎么变成一堂课？从刘梦霏的“课游”研究出发，想想老师该怎么选游戏，又怎样把游戏里的体验变成课堂讨论。"
+      "description": "游戏素养只属于青少年玩家吗？刘梦霏主张让教师、家长等“非玩家”也理解游戏，让商业游戏走进日常课堂，推动社会从“防沉迷”走向“游戏育人”。"
     },
     {
       "name": "游戏化教育 / Gamification",
-      "subtitle": "Daniel Cermak-Sassenrath · 教育游戏设计",
+      "subtitle": "Daniel Cermak-Sassenrath · 教育游戏化及其挑战",
       "symbol": "◇",
       "color": "#ff8094",
-      "description": "让学生自己设计游戏，会学到什么？从 Daniel 参与的化工教育游戏项目出发，思考怎样设计规则和反馈，让游戏机制服务于学习目标。"
+      "description": "教育游戏化能为学习带来什么？放进真实的教学场景，它又会遇到哪些挑战？"
     },
     {
       "name": "游戏设计与学习 / Game Design",
-      "subtitle": "Antti Koskinen · 游戏式学习与实验研究",
+      "subtitle": "Antti Koskinen · 学习游戏的设计与学习体验",
       "symbol": "✳",
       "color": "#71e8b8",
-      "description": "游戏难度该怎么调？游戏又如何帮助中学生理解 AI 伦理？Antti 用实验检验具体的设计选择怎样影响学生的学习和动机。"
+      "description": "学习游戏及其设计，如何影响学习者的动机、情感体验和个体学习过程？Antti 从游戏式学习的实验研究出发展开讨论。"
     },
     {
       "name": "学生研究 / Student Research",
       "subtitle": "Mette Christiansen · Polina Smirnova · 儿童的分享行为",
       "symbol": "✦",
       "color": "#8594ff",
-      "description": "孩子在游戏里愿意分享，现实中也会一样慷慨吗？两位学生演讲者结合游戏内的分享提示和经典的独裁者博弈实验，比较 8 至 10 岁儿童在游戏内外的分享行为。"
+      "description": "孩子在游戏里的分享，和现实生活中的分享有关系吗？两位学生演讲者结合游戏内的分享提示和独裁者博弈实验，研究 8 至 10 岁儿童在游戏内外分享行为之间的关联。"
     }
   ],
   "speakers": [
@@ -167,7 +168,7 @@
       "title": "开场与介绍 / Opening & Introduction",
       "speaker": "",
       "format": "开场 / Opening",
-      "place": "哔哩哔哩 / Zoom 线上直播",
+      "place": "腾讯会议 / Zoom 线上直播",
       "abstract": ""
     },
     {
@@ -178,7 +179,7 @@
       "title": "刘梦霏报告 / Liu Mengfei Talk",
       "speaker": "刘梦霏 Liu Mengfei",
       "format": "报告 / Talk",
-      "place": "哔哩哔哩 / Zoom 线上直播",
+      "place": "腾讯会议 / Zoom 线上直播",
       "abstract": "报告题目待定。报告后预留 5 分钟机动时间。"
     },
     {
@@ -189,7 +190,7 @@
       "title": "Daniel 报告 / Daniel’s Talk",
       "speaker": "Daniel Cermak-Sassenrath",
       "format": "报告 / Talk",
-      "place": "哔哩哔哩 / Zoom 线上直播",
+      "place": "腾讯会议 / Zoom 线上直播",
       "abstract": "Educational gamification and challenges connected to it。报告后预留 5 分钟机动时间。"
     },
     {
@@ -200,7 +201,7 @@
       "title": "圆桌讨论 / Panel",
       "speaker": "",
       "format": "讨论 / Panel",
-      "place": "哔哩哔哩 / Zoom 线上直播",
+      "place": "腾讯会议 / Zoom 线上直播",
       "abstract": ""
     },
     {
@@ -211,7 +212,7 @@
       "title": "休息 / Break",
       "speaker": "",
       "format": "休息 / Break",
-      "place": "哔哩哔哩 / Zoom 线上直播",
+      "place": "腾讯会议 / Zoom 线上直播",
       "abstract": ""
     },
     {
@@ -222,7 +223,7 @@
       "title": "学生报告 / Student Talk",
       "speaker": "Mette Christiansen · Polina Smirnova",
       "format": "学生报告 / Student Talk",
-      "place": "哔哩哔哩 / Zoom 线上直播",
+      "place": "腾讯会议 / Zoom 线上直播",
       "abstract": "儿童在游戏与现实生活中的分享行为。报告后预留 5 分钟机动时间。"
     },
     {
@@ -233,7 +234,7 @@
       "title": "Antti 报告 / Antti’s Talk",
       "speaker": "Antti Koskinen",
       "format": "报告 / Talk",
-      "place": "哔哩哔哩 / Zoom 线上直播",
+      "place": "腾讯会议 / Zoom 线上直播",
       "abstract": {
         "en": "How learning games and their design can shape learners’ motivation, emotional experiences, and individual learning processes.",
         "zh": "学习游戏及其设计如何塑造学习者的动机、情感体验和个体学习过程。"
@@ -243,7 +244,7 @@
   "practical": [
     {
       "title": "观看方式 / How to watch",
-      "text": "可在哔哩哔哩观看直播，也可通过 Eventbrite 报名获取 Zoom 链接。"
+      "text": "可通过腾讯会议直接入会（会议号 835-761-847），也可通过 Eventbrite 报名获取 Zoom 链接。"
     },
     {
       "title": "日期与时区 / Date & time",
