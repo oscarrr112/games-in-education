@@ -8,7 +8,7 @@ Games in Education · 游戏与教育
 部署时请将四个 HTML（两个首页和两个跳转页）和 assets 文件夹一起放到同一目录。样式和脚本已内嵌在页面里，图片放在 assets 文件夹中单独加载，这样页面更小，两个语言版本也能共用同一批图片。
 
 更新活动信息
-在 src/content.json 中填写 conference.tencentMeetingUrl（腾讯会议入会链接）和 conference.tencentMeetingId（会议号），中文页面会显示“进入腾讯会议”按钮。conference.registrationUrl 用于 Eventbrite 报名。
+在 src/content.json 中填写 conference.tencentMeetingUrl（腾讯会议入会链接）和 conference.tencentMeetingId（会议号），中文页面会显示“进入腾讯会议”按钮。conference.registrationUrl 用于 Eventbrite 报名。conference.venue 是首屏“线下参与”的时间和地址（中英文）。
 活动文案有变动时，同时更新 src/content.json 和 src/app.js 对应的中英翻译。
 学生演讲者的信息写在 src/content.json 的 speakers 最后一项（含 members 成员列表），中英文以 {en, zh} 形式直接写在该项里。
 在本目录运行 node build.cjs 重新生成四个 HTML 和 assets 文件夹，无需安装第三方依赖。

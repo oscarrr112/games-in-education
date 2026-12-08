@@ -3,6 +3,13 @@
     "name": "Games in Education",
     "date": "12 月 11 日 · 斯德哥尔摩 09:00–12:00 / 北京 16:00–19:00",
     "location": "腾讯会议和 Zoom 线上直播 · 英文演讲，中文字幕",
+    "venue": {
+      "time": {"en": "09:00–12:00 Stockholm", "zh": "斯德哥尔摩时间 09:00–12:00"},
+      "address": {
+        "en": "Auditorium E22, Uppsala University, Campus Gotland, Cramérgatan 3, Visby, Sweden",
+        "zh": "瑞典维斯比，乌普萨拉大学哥特兰校区 E22 报告厅（Cramérgatan 3）"
+      }
+    },
     "heroTitle": "Games in<br><em>Education</em>",
     "heroText": "游戏能不能真正帮助学习？又该怎样帮助学习？",
     "classroomImage": "",

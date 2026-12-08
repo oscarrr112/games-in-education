@@ -343,18 +343,19 @@ function heroMarkup(conference) {
   return `<section class="hero" id="classroom" tabindex="-1">
     <div class="wrap hero-inner">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="square" aria-hidden="true"></span>${local('Online event', '游戏与教育')}</p>
+        <p class="eyebrow"><span class="square" aria-hidden="true"></span>${local('Online and in person', '游戏与教育')}</p>
         <h1 lang="en">${escapeHTML(conference.heroTitle).replace('&lt;br&gt;', '<br>').replace('&lt;em&gt;', '<span>').replace('&lt;/em&gt;', '</span>')}</h1>
         <p class="question">${esc(conference.heroText).replace(local('? If', '？又'), local('?<br>If', '？<br>又'))}</p>
         <dl class="event-meta">
           <div><dt>${local('Date & time', '活动时间')}</dt><dd><strong>${escapeHTML(date)}</strong><br>${escapeHTML(times)}</dd></div>
           <div>
-            <dt>${local('Format & language', '形式与语言')}</dt>
+            <dt>${local('Join online', '线上参与')}</dt>
             <dd>
               ${esc(conference.location)}
               ${eventbrite ? `<a class="event-meta-link" href="${escapeHTML(eventbrite)}" target="_blank" rel="noopener">${local('Register on Eventbrite', '通过 Eventbrite 报名')} ↗</a>` : ''}
             </dd>
           </div>
+          <div><dt>${local('Join in person', '线下参与')}</dt><dd><strong>${esc(conference.venue.time)}</strong><br>${esc(conference.venue.address)}</dd></div>
         </dl>
       </div>
       <div class="hero-media">
