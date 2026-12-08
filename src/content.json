@@ -1,7 +1,7 @@
 {
   "conference": {
     "name": "Games in Education",
-    "date": "12 月 11 日 · 瑞典 09:00–12:00 / 北京 16:00–19:00",
+    "date": "12 月 11 日 · 斯德哥尔摩 09:00–12:00 / 北京 16:00–19:00",
     "location": "腾讯会议和 Zoom 线上直播 · 英文演讲，中文字幕",
     "heroTitle": "Games in<br><em>Education</em>",
     "heroText": "游戏能不能真正帮助学习？又该怎样帮助学习？",
@@ -20,7 +20,7 @@
     "speakerTitle": "嘉宾介绍<br><em>Speakers</em>",
     "speakerText": "三位任职于芬兰、瑞典和中国高校的研究者，以及两位乌普萨拉大学的学生演讲者，分享游戏与教育的不同路径。",
     "mapTitle": "活动日程<br><em>Programme</em>",
-    "mapText": "12 月 11 日。可切换瑞典时间、北京时间或 UTC。",
+    "mapText": "12 月 11 日。可切换斯德哥尔摩时间、北京时间或 UTC。",
     "prepTitle": "观看须知<br><em>Event details</em>",
     "prepText": "了解本次直播的时间、语言和观看方式。",
     "finalTitle": "线上直播<br><em>Watch online</em>",
@@ -60,14 +60,14 @@
     {
       "name": "刘梦霏 Liu Mengfei",
       "role": "教师、硕士生导师 / Lecturer and master’s supervisor",
-      "affiliation": "北京师范大学艺术与传媒学院 · 游戏的人档案馆馆长\nSchool of Arts and Communication, Beijing Normal University · Curator, The Archivers of Games",
+      "affiliation": "北京师范大学艺术与传媒学院 · 游戏的人档案馆馆长\nSchool of Arts and Communication, Beijing Normal University · Curator, 游戏的人档案馆 Homo Ludens Archive",
       "photo": "",
-      "bio": "北京师范大学艺术与传媒学院数字媒体系讲师、硕士生导师，游戏研究学者，兼任“游戏的人档案馆”馆长\n\n研究聚焦于游戏史、游戏文化、游戏素养教育及游戏化学习设计。针对数字时代教育面临的挑战，她提出游戏素养不仅关乎青少年玩家，更应覆盖教师、家长等“非玩家”群体，推动社会从“单向防沉迷与限制”转向“建设性的游戏育人”。在实践层面，她发起了“游戏育人工作坊”，与高校学生及一线教师共同探索商业游戏在日常课堂中的教育应用与教案开发。\n\nLecturer and Master’s Supervisor, Department of Digital Media, School of Arts and Communication, Beijing Normal University; Game Studies Scholar; Curator, The Archivers of Games\n\nHer research focuses on game history, game culture, game literacy, and game-based learning design. Addressing the challenges of education in the digital age, she advocates expanding game literacy beyond young players to include \"non-players\" such as teachers and parents—shifting public discourse from one-way restriction toward constructive educational engagement. In practice, she initiated the Games in Education Workshop, working alongside university students and practicing teachers to explore the classroom integration of commercial games and co-develop lesson plans.",
+      "bio": "北京师范大学艺术与传媒学院数字媒体系讲师、硕士生导师，游戏研究学者，兼任“游戏的人档案馆”馆长\n\n研究聚焦于游戏史、游戏文化、游戏素养教育及游戏化学习设计。针对数字时代教育面临的挑战，她提出游戏素养不仅关乎青少年玩家，更应覆盖教师、家长等“非玩家”群体，推动社会从“单向防沉迷与限制”转向“建设性的游戏育人”。在实践层面，她发起了“游戏育人工作坊”，与高校学生及一线教师共同探索商业游戏在日常课堂中的教育应用与教案开发。\n\nLecturer and Master’s Supervisor, Department of Digital Media, School of Arts and Communication, Beijing Normal University; Game Studies Scholar; Curator, 游戏的人档案馆 Homo Ludens Archive\n\nHer research focuses on game history, game culture, game literacy, and game-based learning design. Addressing the challenges of education in the digital age, she advocates expanding game literacy beyond young players to include \"non-players\" such as teachers and parents—shifting public discourse from one-way restriction toward constructive educational engagement. In practice, she initiated the Games in Education Workshop, working alongside university students and practicing teachers to explore the classroom integration of commercial games and co-develop lesson plans.",
       "title": "报告题目待定 / To be announced",
       "abstract": "",
       "language": "",
       "tech": "",
-      "timezone": "瑞典 CET / 北京 UTC+8",
+      "timezone": "斯德哥尔摩 CET / 北京 UTC+8",
       "time": "09:05–09:35 CET / 16:05–16:35 北京",
       "session": "liu",
       "color": "#a8d6aa"
@@ -82,7 +82,7 @@
       "abstract": "",
       "language": "",
       "tech": "",
-      "timezone": "瑞典 CET / 北京 UTC+8",
+      "timezone": "斯德哥尔摩 CET / 北京 UTC+8",
       "time": "09:40–10:10 CET / 16:40–17:10 北京",
       "session": "daniel",
       "color": "#a8d6aa"
@@ -100,7 +100,7 @@
       "abstract": "",
       "language": "",
       "tech": "",
-      "timezone": "瑞典 CET / 北京 UTC+8",
+      "timezone": "斯德哥尔摩 CET / 北京 UTC+8",
       "time": "11:30–12:00 CET / 18:30–19:00 北京",
       "session": "antti",
       "color": "#a8d6aa"
@@ -220,7 +220,7 @@
       "day": 1,
       "start": "2026-12-11T11:00:00+01:00",
       "end": "2026-12-11T11:25:00+01:00",
-      "title": "学生报告 / Student Talk",
+      "title": "Mette & Polina 报告 / Mette & Polina’s Talk",
       "speaker": "Mette Christiansen · Polina Smirnova",
       "format": "学生报告 / Student Talk",
       "place": "腾讯会议 / Zoom 线上直播",
@@ -248,7 +248,7 @@
     },
     {
       "title": "日期与时区 / Date & time",
-      "text": "12 月 11 日，瑞典时间 09:00–12:00（CET，UTC+1），北京时间 16:00–19:00（UTC+8）。"
+      "text": "12 月 11 日，斯德哥尔摩时间 09:00–12:00（CET，UTC+1），北京时间 16:00–19:00（UTC+8）。"
     },
     {
       "title": "活动语言 / Language",

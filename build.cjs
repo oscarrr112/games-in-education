@@ -45,6 +45,43 @@ const languageScript = read('language.js');
 const universityLogo = image('uppsala-university.svg', 'svg+xml');
 const conferenceLogo = image('conference.png', 'png');
 
+// Text and poster shown when the link is shared (Discord, WhatsApp, ...).
+// Those services need full URLs, not relative paths.
+const siteUrl = 'https://oscarrr112.github.io/games-in-education/';
+const shareImage = {url: siteUrl + image('share.jpg'), width: 1200, height: 800};
+const share = {
+  en: {
+    title: 'Games in Education: Can games really help us learn?',
+    description: 'Friday 11 December, 09:00–12:00 CET / 16:00–19:00 Beijing. Online via Zoom, hosted by Master’s students in Game Design at Uppsala University.',
+    url: siteUrl,
+    locale: 'en_GB'
+  },
+  zh: {
+    title: '游戏与教育：游戏能不能真正帮助学习？',
+    description: '12 月 11 日（周五）北京时间 16:00–19:00 / CET 09:00–12:00。腾讯会议和 Zoom 线上直播，由乌普萨拉大学游戏设计硕士生主办。',
+    url: siteUrl + eventPages.zh,
+    locale: 'zh_CN'
+  }
+};
+
+function shareMeta(language) {
+  const {title, description, url, locale} = share[language];
+  const tag = (attribute, name, content) => `<meta ${attribute}="${name}" content="${escapeHTML(content)}">`;
+  return [
+    tag('name', 'description', description),
+    tag('property', 'og:type', 'website'),
+    tag('property', 'og:title', title),
+    tag('property', 'og:description', description),
+    tag('property', 'og:url', url),
+    tag('property', 'og:locale', locale),
+    tag('property', 'og:image', shareImage.url),
+    tag('property', 'og:image:width', shareImage.width),
+    tag('property', 'og:image:height', shareImage.height),
+    tag('property', 'og:image:alt', 'Games in Education event poster'),
+    tag('name', 'twitter:card', 'summary_large_image')
+  ].join('\n');
+}
+
 function headerMarkup(language) {
   const bilingual = text => localizedText(language, text);
   return `<header class="header bar">
@@ -96,6 +133,7 @@ for (const language of Object.keys(localeCodes)) {
   const replacements = {
     __LANG__: localeCodes[language],
     __LANGUAGE_REDIRECT__: language === 'en' ? `<script>${read('language-redirect.js')}</script>` : '',
+    __SHARE_META__: shareMeta(language),
     __STYLE__: style,
     __HEADER__: headerMarkup(language),
     __CONTENT__: inlineJSON(siteData),

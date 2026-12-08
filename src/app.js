@@ -9,7 +9,7 @@ const copy = {
     "嘉宾介绍<br><em>Speakers</em>": "<em>Speakers</em>",
     "三位任职于芬兰、瑞典和中国高校的研究者，以及两位乌普萨拉大学的学生演讲者，分享游戏与教育的不同路径。": "Three researchers based at universities in Finland, Sweden and China, joined by two student speakers from Uppsala University, share different approaches to games in education.",
     "活动日程<br><em>Programme</em>": "<em>Programme</em>",
-    "12 月 11 日。可切换瑞典时间、北京时间或 UTC。": "11 December. View times in Swedish time, Beijing time or UTC.",
+    "12 月 11 日。可切换斯德哥尔摩时间、北京时间或 UTC。": "11 December. View times in Stockholm time, Beijing time or UTC.",
     "观看须知<br><em>Event details</em>": "<em>Event details</em>",
     "了解本次直播的时间、语言和观看方式。": "Find the livestream details, event times and languages.",
     "线上直播<br><em>Watch online</em>": "<em>Watch online</em>",
@@ -17,7 +17,7 @@ const copy = {
     "Games in Education": "Games in Education",
     "Games in<br><em>Education</em>": "Games in<br><em>Education</em>",
     "游戏能不能真正帮助学习？又该怎样帮助学习？": "Can games really help us learn? If so, how?",
-    "12 月 11 日 · 瑞典 09:00–12:00 / 北京 16:00–19:00": "11 December · 09:00–12:00 Sweden / 16:00–19:00 Beijing",
+    "12 月 11 日 · 斯德哥尔摩 09:00–12:00 / 北京 16:00–19:00": "11 December · 09:00–12:00 Stockholm / 16:00–19:00 Beijing",
     "腾讯会议和 Zoom 线上直播 · 英文演讲，中文字幕": "Online via Zoom · In English, with Chinese subtitles",
     "商业游戏进课堂 / Games in Class": "Games in Class",
     "刘梦霏 · 课游（Class-i-Game）与游戏素养": "Liu Mengfei · Class-i-Game and game literacy",
@@ -32,8 +32,8 @@ const copy = {
     "Mette Christiansen · Polina Smirnova · 儿童的分享行为": "Mette Christiansen · Polina Smirnova · Children’s sharing",
     "孩子在游戏里的分享，和现实生活中的分享有关系吗？两位学生演讲者结合游戏内的分享提示和独裁者博弈实验，研究 8 至 10 岁儿童在游戏内外分享行为之间的关联。": "Is how children share in a game related to how they share in real life? Two student speakers study children aged 8–10, using an in-game sharing prompt and a dictator task.",
     "刘梦霏 Liu Mengfei": "Liu Mengfei",
-    "北京师范大学艺术与传媒学院 · 游戏的人档案馆馆长\nSchool of Arts and Communication, Beijing Normal University · Curator, The Archivers of Games": "School of Arts and Communication, Beijing Normal University · Curator, The Archivers of Games",
-    "北京师范大学艺术与传媒学院数字媒体系讲师、硕士生导师，游戏研究学者，兼任“游戏的人档案馆”馆长\n\n研究聚焦于游戏史、游戏文化、游戏素养教育及游戏化学习设计。针对数字时代教育面临的挑战，她提出游戏素养不仅关乎青少年玩家，更应覆盖教师、家长等“非玩家”群体，推动社会从“单向防沉迷与限制”转向“建设性的游戏育人”。在实践层面，她发起了“游戏育人工作坊”，与高校学生及一线教师共同探索商业游戏在日常课堂中的教育应用与教案开发。\n\nLecturer and Master’s Supervisor, Department of Digital Media, School of Arts and Communication, Beijing Normal University; Game Studies Scholar; Curator, The Archivers of Games\n\nHer research focuses on game history, game culture, game literacy, and game-based learning design. Addressing the challenges of education in the digital age, she advocates expanding game literacy beyond young players to include \"non-players\" such as teachers and parents—shifting public discourse from one-way restriction toward constructive educational engagement. In practice, she initiated the Games in Education Workshop, working alongside university students and practicing teachers to explore the classroom integration of commercial games and co-develop lesson plans.": "Lecturer and Master’s Supervisor, Department of Digital Media, School of Arts and Communication, Beijing Normal University; Game Studies Scholar; Curator, The Archivers of Games\n\nHer research focuses on game history, game culture, game literacy, and game-based learning design. Addressing the challenges of education in the digital age, she advocates expanding game literacy beyond young players to include \"non-players\" such as teachers and parents—shifting public discourse from one-way restriction toward constructive educational engagement. In practice, she initiated the Games in Education Workshop, working alongside university students and practicing teachers to explore the classroom integration of commercial games and co-develop lesson plans.",
+    "北京师范大学艺术与传媒学院 · 游戏的人档案馆馆长\nSchool of Arts and Communication, Beijing Normal University · Curator, 游戏的人档案馆 Homo Ludens Archive": "School of Arts and Communication, Beijing Normal University · Curator, 游戏的人档案馆 Homo Ludens Archive",
+    "北京师范大学艺术与传媒学院数字媒体系讲师、硕士生导师，游戏研究学者，兼任“游戏的人档案馆”馆长\n\n研究聚焦于游戏史、游戏文化、游戏素养教育及游戏化学习设计。针对数字时代教育面临的挑战，她提出游戏素养不仅关乎青少年玩家，更应覆盖教师、家长等“非玩家”群体，推动社会从“单向防沉迷与限制”转向“建设性的游戏育人”。在实践层面，她发起了“游戏育人工作坊”，与高校学生及一线教师共同探索商业游戏在日常课堂中的教育应用与教案开发。\n\nLecturer and Master’s Supervisor, Department of Digital Media, School of Arts and Communication, Beijing Normal University; Game Studies Scholar; Curator, 游戏的人档案馆 Homo Ludens Archive\n\nHer research focuses on game history, game culture, game literacy, and game-based learning design. Addressing the challenges of education in the digital age, she advocates expanding game literacy beyond young players to include \"non-players\" such as teachers and parents—shifting public discourse from one-way restriction toward constructive educational engagement. In practice, she initiated the Games in Education Workshop, working alongside university students and practicing teachers to explore the classroom integration of commercial games and co-develop lesson plans.": "Lecturer and Master’s Supervisor, Department of Digital Media, School of Arts and Communication, Beijing Normal University; Game Studies Scholar; Curator, 游戏的人档案馆 Homo Ludens Archive\n\nHer research focuses on game history, game culture, game literacy, and game-based learning design. Addressing the challenges of education in the digital age, she advocates expanding game literacy beyond young players to include \"non-players\" such as teachers and parents—shifting public discourse from one-way restriction toward constructive educational engagement. In practice, she initiated the Games in Education Workshop, working alongside university students and practicing teachers to explore the classroom integration of commercial games and co-develop lesson plans.",
     "报告题目待定 / To be announced": "Talk title to be announced",
     "09:05–09:35 CET / 16:05–16:35 北京": "09:05–09:35 CET / 16:05–16:35 Beijing",
     "教师、硕士生导师 / Lecturer and master’s supervisor": "Lecturer and master’s supervisor",
@@ -59,6 +59,7 @@ const copy = {
     "讨论 / Panel": "Panel",
     "休息 / Break": "Break",
     "学生报告 / Student Talk": "Student Talk",
+    "Mette & Polina 报告 / Mette & Polina’s Talk": "Mette & Polina’s Talk",
     "儿童在游戏与现实生活中的分享行为。报告后预留 5 分钟机动时间。": "Children’s Sharing in Games and Everyday Life. A five-minute buffer follows the talk.",
     "11:00–11:25 CET / 18:00–18:25 北京": "11:00–11:25 CET / 18:00–18:25 Beijing",
     "Antti 报告 / Antti’s Talk": "Antti’s Talk",
@@ -66,7 +67,7 @@ const copy = {
     "观看方式 / How to watch": "How to watch",
     "可通过腾讯会议直接入会（会议号 835-761-847），也可通过 Eventbrite 报名获取 Zoom 链接。": "Register on Eventbrite to receive the Zoom link.",
     "日期与时区 / Date & time": "Date & time",
-    "12 月 11 日，瑞典时间 09:00–12:00（CET，UTC+1），北京时间 16:00–19:00（UTC+8）。": "11 December, 09:00–12:00 in Sweden (CET, UTC+1) and 16:00–19:00 in Beijing (UTC+8).",
+    "12 月 11 日，斯德哥尔摩时间 09:00–12:00（CET，UTC+1），北京时间 16:00–19:00（UTC+8）。": "11 December, 09:00–12:00 in Stockholm (CET, UTC+1) and 16:00–19:00 in Beijing (UTC+8).",
     "活动语言 / Language": "Language",
     "所有演讲均为英文，并配有中文字幕。\nAll talks are in English, with Chinese subtitles.": "All talks are in English, with Chinese subtitles.",
     "跳至会议内容": "Skip to event content",
@@ -91,11 +92,11 @@ const copy = {
     "地图视图": "Map view",
     "列表视图": "List view",
     "日程显示时区": "Programme time zone",
-    "瑞典 · CET (UTC+1)": "Sweden · CET (UTC+1)",
+    "斯德哥尔摩 · CET (UTC+1)": "Stockholm · CET (UTC+1)",
     "北京 · CST (UTC+8)": "Beijing · CST (UTC+8)",
     "点选地图中的日程节点": "Select a programme session",
     "进入会场，查看参会须知": "See event details",
-    "直播从瑞典时间 09:00 / 北京时间 16:00 开始。": "The livestream starts at 09:00 in Sweden and 16:00 in Beijing.",
+    "直播从斯德哥尔摩时间 09:00 / 北京时间 16:00 开始。": "The livestream starts at 09:00 in Stockholm and 16:00 in Beijing.",
     "触碰桌面上的参会物品": "Explore event information",
     "打开地图，查看地点与交通": "How to watch",
     "查看时钟，了解日期与时区": "Date and time zone",
@@ -137,7 +138,7 @@ const copy = {
     "游戏如何帮助学习？<br><em>How can games help us learn?</em>": "游戏如何帮助学习？",
     "嘉宾介绍<br><em>Speakers</em>": "<em>嘉宾介绍</em>",
     "活动日程<br><em>Programme</em>": "<em>活动日程</em>",
-    "12 月 11 日。可切换瑞典时间、北京时间或 UTC。": "12 月 11 日。可切换瑞典时间、北京时间或 UTC。",
+    "12 月 11 日。可切换斯德哥尔摩时间、北京时间或 UTC。": "12 月 11 日。可切换斯德哥尔摩时间、北京时间或 UTC。",
     "观看须知<br><em>Event details</em>": "<em>观看须知</em>",
     "了解本次直播的时间、语言和观看方式。": "了解本次直播的时间、语言和观看方式。",
     "线上直播<br><em>Watch online</em>": "<em>线上直播</em>",
@@ -145,7 +146,7 @@ const copy = {
     "Games in Education": "游戏与教育",
     "Games in<br><em>Education</em>": "<em>游戏与教育</em>",
     "游戏能不能真正帮助学习？又该怎样帮助学习？": "游戏能不能真正帮助学习？又该怎样帮助学习？",
-    "12 月 11 日 · 瑞典 09:00–12:00 / 北京 16:00–19:00": "12 月 11 日 · 瑞典 09:00–12:00 / 北京 16:00–19:00",
+    "12 月 11 日 · 斯德哥尔摩 09:00–12:00 / 北京 16:00–19:00": "12 月 11 日 · 斯德哥尔摩 09:00–12:00 / 北京 16:00–19:00",
     "腾讯会议和 Zoom 线上直播 · 英文演讲，中文字幕": "腾讯会议和 Zoom 线上直播 · 英文演讲，中文字幕",
     "商业游戏进课堂 / Games in Class": "商业游戏进课堂",
     "刘梦霏 · 课游（Class-i-Game）与游戏素养": "刘梦霏 · 课游（Class-i-Game）与游戏素养",
@@ -158,8 +159,8 @@ const copy = {
     "学习游戏及其设计，如何影响学习者的动机、情感体验和个体学习过程？Antti 从游戏式学习的实验研究出发展开讨论。": "学习游戏及其设计，如何影响学习者的动机、情感体验和个体学习过程？Antti 从游戏式学习的实验研究出发展开讨论。",
     "学生研究 / Student Research": "学生研究",
     "刘梦霏 Liu Mengfei": "刘梦霏",
-    "北京师范大学艺术与传媒学院 · 游戏的人档案馆馆长\nSchool of Arts and Communication, Beijing Normal University · Curator, The Archivers of Games": "北京师范大学艺术与传媒学院 · 游戏的人档案馆馆长",
-    "北京师范大学艺术与传媒学院数字媒体系讲师、硕士生导师，游戏研究学者，兼任“游戏的人档案馆”馆长\n\n研究聚焦于游戏史、游戏文化、游戏素养教育及游戏化学习设计。针对数字时代教育面临的挑战，她提出游戏素养不仅关乎青少年玩家，更应覆盖教师、家长等“非玩家”群体，推动社会从“单向防沉迷与限制”转向“建设性的游戏育人”。在实践层面，她发起了“游戏育人工作坊”，与高校学生及一线教师共同探索商业游戏在日常课堂中的教育应用与教案开发。\n\nLecturer and Master’s Supervisor, Department of Digital Media, School of Arts and Communication, Beijing Normal University; Game Studies Scholar; Curator, The Archivers of Games\n\nHer research focuses on game history, game culture, game literacy, and game-based learning design. Addressing the challenges of education in the digital age, she advocates expanding game literacy beyond young players to include \"non-players\" such as teachers and parents—shifting public discourse from one-way restriction toward constructive educational engagement. In practice, she initiated the Games in Education Workshop, working alongside university students and practicing teachers to explore the classroom integration of commercial games and co-develop lesson plans.": "北京师范大学艺术与传媒学院数字媒体系讲师、硕士生导师，游戏研究学者，兼任“游戏的人档案馆”馆长\n\n研究聚焦于游戏史、游戏文化、游戏素养教育及游戏化学习设计。针对数字时代教育面临的挑战，她提出游戏素养不仅关乎青少年玩家，更应覆盖教师、家长等“非玩家”群体，推动社会从“单向防沉迷与限制”转向“建设性的游戏育人”。在实践层面，她发起了“游戏育人工作坊”，与高校学生及一线教师共同探索商业游戏在日常课堂中的教育应用与教案开发。",
+    "北京师范大学艺术与传媒学院 · 游戏的人档案馆馆长\nSchool of Arts and Communication, Beijing Normal University · Curator, 游戏的人档案馆 Homo Ludens Archive": "北京师范大学艺术与传媒学院 · 游戏的人档案馆馆长",
+    "北京师范大学艺术与传媒学院数字媒体系讲师、硕士生导师，游戏研究学者，兼任“游戏的人档案馆”馆长\n\n研究聚焦于游戏史、游戏文化、游戏素养教育及游戏化学习设计。针对数字时代教育面临的挑战，她提出游戏素养不仅关乎青少年玩家，更应覆盖教师、家长等“非玩家”群体，推动社会从“单向防沉迷与限制”转向“建设性的游戏育人”。在实践层面，她发起了“游戏育人工作坊”，与高校学生及一线教师共同探索商业游戏在日常课堂中的教育应用与教案开发。\n\nLecturer and Master’s Supervisor, Department of Digital Media, School of Arts and Communication, Beijing Normal University; Game Studies Scholar; Curator, 游戏的人档案馆 Homo Ludens Archive\n\nHer research focuses on game history, game culture, game literacy, and game-based learning design. Addressing the challenges of education in the digital age, she advocates expanding game literacy beyond young players to include \"non-players\" such as teachers and parents—shifting public discourse from one-way restriction toward constructive educational engagement. In practice, she initiated the Games in Education Workshop, working alongside university students and practicing teachers to explore the classroom integration of commercial games and co-develop lesson plans.": "北京师范大学艺术与传媒学院数字媒体系讲师、硕士生导师，游戏研究学者，兼任“游戏的人档案馆”馆长\n\n研究聚焦于游戏史、游戏文化、游戏素养教育及游戏化学习设计。针对数字时代教育面临的挑战，她提出游戏素养不仅关乎青少年玩家，更应覆盖教师、家长等“非玩家”群体，推动社会从“单向防沉迷与限制”转向“建设性的游戏育人”。在实践层面，她发起了“游戏育人工作坊”，与高校学生及一线教师共同探索商业游戏在日常课堂中的教育应用与教案开发。",
     "报告题目待定 / To be announced": "报告题目待定",
     "09:05–09:35 CET / 16:05–16:35 北京": "09:05–09:35 CET / 16:05–16:35 北京",
     "教师、硕士生导师 / Lecturer and master’s supervisor": "教师、硕士生导师",
@@ -185,12 +186,13 @@ const copy = {
     "讨论 / Panel": "讨论",
     "休息 / Break": "休息",
     "学生报告 / Student Talk": "学生报告",
+    "Mette & Polina 报告 / Mette & Polina’s Talk": "Mette & Polina 报告",
     "Antti 报告 / Antti’s Talk": "Antti 报告",
     "报告题目待定。": "报告题目待定。",
     "观看方式 / How to watch": "观看方式",
     "可通过腾讯会议直接入会（会议号 835-761-847），也可通过 Eventbrite 报名获取 Zoom 链接。": "可通过腾讯会议直接入会（会议号 835-761-847），也可通过 Eventbrite 报名获取 Zoom 链接。",
     "日期与时区 / Date & time": "日期与时区",
-    "12 月 11 日，瑞典时间 09:00–12:00（CET，UTC+1），北京时间 16:00–19:00（UTC+8）。": "12 月 11 日，瑞典时间 09:00–12:00（CET，UTC+1），北京时间 16:00–19:00（UTC+8）。",
+    "12 月 11 日，斯德哥尔摩时间 09:00–12:00（CET，UTC+1），北京时间 16:00–19:00（UTC+8）。": "12 月 11 日，斯德哥尔摩时间 09:00–12:00（CET，UTC+1），北京时间 16:00–19:00（UTC+8）。",
     "活动语言 / Language": "活动语言",
     "所有演讲均为英文，并配有中文字幕。\nAll talks are in English, with Chinese subtitles.": "所有演讲均为英文，并配有中文字幕。",
     "跳至会议内容": "跳至会议内容",
@@ -215,11 +217,11 @@ const copy = {
     "地图视图": "地图视图",
     "列表视图": "列表视图",
     "日程显示时区": "日程显示时区",
-    "瑞典 · CET (UTC+1)": "瑞典 · CET (UTC+1)",
+    "斯德哥尔摩 · CET (UTC+1)": "斯德哥尔摩 · CET (UTC+1)",
     "北京 · CST (UTC+8)": "北京 · CST (UTC+8)",
     "点选地图中的日程节点": "点选地图中的日程节点",
     "进入会场，查看参会须知": "进入会场，查看参会须知",
-    "直播从瑞典时间 09:00 / 北京时间 16:00 开始。": "直播从瑞典时间 09:00、北京时间 16:00 开始。",
+    "直播从斯德哥尔摩时间 09:00 / 北京时间 16:00 开始。": "直播从斯德哥尔摩时间 09:00、北京时间 16:00 开始。",
     "触碰桌面上的参会物品": "触碰桌面上的参会物品",
     "打开地图，查看地点与交通": "观看方式",
     "查看时钟，了解日期与时区": "日期与时区",
@@ -521,7 +523,7 @@ function eventMarkup() {
         <div>
           <button type="button" id="toggle-map" aria-pressed="${mapList}">${tr(mapList ? '地图视图' : '列表视图')}</button>
           <select id="timezone" aria-label="${tr('日程显示时区')}">
-            <option value="Europe/Stockholm">${tr('瑞典 · CET (UTC+1)')}</option>
+            <option value="Europe/Stockholm">${tr('斯德哥尔摩 · CET (UTC+1)')}</option>
             <option value="Asia/Shanghai">${tr('北京 · CST (UTC+8)')}</option>
             <option value="UTC">UTC</option>
           </select>
@@ -534,7 +536,7 @@ function eventMarkup() {
       ${programmeFallback()}
       <div class="venue">
         <a class="venue-object" href="#prepare" aria-label="${tr('进入会场，查看参会须知')}" title="${tr('进入会场，查看参会须知')}"><img src="${assets.venue}" alt="" width="49" height="49"></a>
-        <p>${tr('直播从瑞典时间 09:00 / 北京时间 16:00 开始。')}</p>
+        <p>${tr('直播从斯德哥尔摩时间 09:00 / 北京时间 16:00 开始。')}</p>
       </div>
     </div></section>`;
 }
@@ -710,7 +712,7 @@ function time(value, timeZone = zone) {
   }).format(new Date(value));
 }
 
-const timezones = { 'Europe/Stockholm': '瑞典 · CET (UTC+1)', 'Asia/Shanghai': '北京 · CST (UTC+8)', UTC: 'UTC' };
+const timezones = { 'Europe/Stockholm': '斯德哥尔摩 · CET (UTC+1)', 'Asia/Shanghai': '北京 · CST (UTC+8)', UTC: 'UTC' };
 function programmeFallback() {
   return `<details class="interactive-fallback" open>
     <summary>${local('Full schedule in all time zones', '查看各时区完整日程')}</summary>
