@@ -52,13 +52,13 @@ const shareImage = {url: siteUrl + image('share.jpg'), width: 1200, height: 800}
 const share = {
   en: {
     title: 'Games in Education: Can games really help us learn?',
-    description: 'Friday 11 December, 09:00–12:00 CET / 16:00–19:00 Beijing. Online via Zoom, hosted by Master’s students in Game Design at Uppsala University.',
+    description: 'Friday 11 December, 09:00–12:00 CET / 16:00–19:00 Beijing. Online via Zoom, or in person: Auditorium E22, Uppsala University, Campus Gotland, Cramérgatan 3, Visby, Sweden.',
     url: siteUrl,
     locale: 'en_GB'
   },
   zh: {
     title: '游戏与教育：游戏能不能真正帮助学习？',
-    description: '12 月 11 日（周五）北京时间 16:00–19:00 / CET 09:00–12:00。腾讯会议和 Zoom 线上直播，由乌普萨拉大学游戏设计硕士生主办。',
+    description: '12 月 11 日（周五）北京时间 16:00–19:00 / CET 09:00–12:00。线上：腾讯会议和 Zoom 直播；线下：瑞典维斯比，乌普萨拉大学哥特兰校区 E22 报告厅。',
     url: siteUrl + eventPages.zh,
     locale: 'zh_CN'
   }
